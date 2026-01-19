@@ -82,6 +82,13 @@
 			);
 			target = 5F621B212F1EDD12005F2ECE /* PulseWidgetsExtension */;
 		};
+		5F621B422F1EE16F005F2ECE /* Exceptions for "Pulse" folder in "Pulse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5F9B1B782F1E9D3E000DEC2D /* Pulse */;
+		};
 		5F9B1BDA2F1EA0D2000DEC2D /* Exceptions for "PulseNotificationService" folder in "PulseNotificationService" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -102,6 +109,9 @@
 		};
 		5F9B1B7B2F1E9D3E000DEC2D /* Pulse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5F621B422F1EE16F005F2ECE /* Exceptions for "Pulse" folder in "Pulse" target */,
+			);
 			path = Pulse;
 			sourceTree = "<group>";
 		};
@@ -121,11 +131,6 @@
 				5F9B1BDA2F1EA0D2000DEC2D /* Exceptions for "PulseNotificationService" folder in "PulseNotificationService" target */,
 			);
 			path = PulseNotificationService;
-			sourceTree = "<group>";
-		};
-		5F9B1C042F1EA16F000DEC2D /* PulseWidgets */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PulseWidgets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -183,7 +188,6 @@
 				5F9B1B8B2F1E9D40000DEC2D /* PulseTests */,
 				5F9B1B952F1E9D40000DEC2D /* PulseUITests */,
 				5F9B1BD32F1EA0D2000DEC2D /* PulseNotificationService */,
-				5F9B1C042F1EA16F000DEC2D /* PulseWidgets */,
 				5F621B252F1EDD12005F2ECE /* PulseWidgets */,
 				5F9B1BB92F1EA082000DEC2D /* Frameworks */,
 				5F9B1B7A2F1E9D3E000DEC2D /* Products */,
@@ -679,6 +683,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pulse/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -710,6 +715,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Pulse/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
