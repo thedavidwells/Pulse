@@ -6,7 +6,26 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5F621B232F1EDD12005F2ECE /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F9B1BBA2F1EA082000DEC2D /* WidgetKit.framework */; };
+		5F621B242F1EDD12005F2ECE /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F9B1BBC2F1EA082000DEC2D /* SwiftUI.framework */; };
+		5F621B352F1EDD13005F2ECE /* PulseWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5F621B222F1EDD12005F2ECE /* PulseWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5F9B1BA72F1E9EDE000DEC2D /* PulseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9B1BA62F1E9EDE000DEC2D /* PulseCore */; };
+		5F9B1BAA2F1E9EF5000DEC2D /* PulseNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9B1BA92F1E9EF5000DEC2D /* PulseNetworking */; };
+		5F9B1BAD2F1E9F07000DEC2D /* PulsePersistence in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9B1BAC2F1E9F07000DEC2D /* PulsePersistence */; };
+		5F9B1BB02F1E9F17000DEC2D /* PulseServices in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9B1BAF2F1E9F17000DEC2D /* PulseServices */; };
+		5F9B1BB32F1E9F25000DEC2D /* PulseUI in Frameworks */ = {isa = PBXBuildFile; productRef = 5F9B1BB22F1E9F25000DEC2D /* PulseUI */; };
+		5F9B1BD92F1EA0D2000DEC2D /* PulseNotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5F9B1BD22F1EA0D2000DEC2D /* PulseNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
+		5F621B332F1EDD13005F2ECE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F9B1B712F1E9D3E000DEC2D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5F621B212F1EDD12005F2ECE;
+			remoteInfo = PulseWidgetsExtension;
+		};
 		5F9B1B892F1E9D40000DEC2D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5F9B1B712F1E9D3E000DEC2D /* Project object */;
@@ -21,15 +40,66 @@
 			remoteGlobalIDString = 5F9B1B782F1E9D3E000DEC2D;
 			remoteInfo = Pulse;
 		};
+		5F9B1BD72F1EA0D2000DEC2D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F9B1B712F1E9D3E000DEC2D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5F9B1BD12F1EA0D2000DEC2D;
+			remoteInfo = PulseNotificationService;
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		5F9B1BDE2F1EA0D2000DEC2D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5F621B352F1EDD13005F2ECE /* PulseWidgetsExtension.appex in Embed Foundation Extensions */,
+				5F9B1BD92F1EA0D2000DEC2D /* PulseNotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		5F621B222F1EDD12005F2ECE /* PulseWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PulseWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F9B1B792F1E9D3E000DEC2D /* Pulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F9B1B882F1E9D40000DEC2D /* PulseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F9B1B922F1E9D40000DEC2D /* PulseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F9B1BBA2F1EA082000DEC2D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		5F9B1BBC2F1EA082000DEC2D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		5F9B1BD22F1EA0D2000DEC2D /* PulseNotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PulseNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5F621B362F1EDD13005F2ECE /* Exceptions for "PulseWidgets" folder in "PulseWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5F621B212F1EDD12005F2ECE /* PulseWidgetsExtension */;
+		};
+		5F9B1BDA2F1EA0D2000DEC2D /* Exceptions for "PulseNotificationService" folder in "PulseNotificationService" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5F9B1BD12F1EA0D2000DEC2D /* PulseNotificationService */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		5F621B252F1EDD12005F2ECE /* PulseWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5F621B362F1EDD13005F2ECE /* Exceptions for "PulseWidgets" folder in "PulseWidgetsExtension" target */,
+			);
+			path = PulseWidgets;
+			sourceTree = "<group>";
+		};
 		5F9B1B7B2F1E9D3E000DEC2D /* Pulse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Pulse;
@@ -45,13 +115,40 @@
 			path = PulseUITests;
 			sourceTree = "<group>";
 		};
+		5F9B1BD32F1EA0D2000DEC2D /* PulseNotificationService */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5F9B1BDA2F1EA0D2000DEC2D /* Exceptions for "PulseNotificationService" folder in "PulseNotificationService" target */,
+			);
+			path = PulseNotificationService;
+			sourceTree = "<group>";
+		};
+		5F9B1C042F1EA16F000DEC2D /* PulseWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PulseWidgets;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		5F621B1F2F1EDD12005F2ECE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F621B242F1EDD12005F2ECE /* SwiftUI.framework in Frameworks */,
+				5F621B232F1EDD12005F2ECE /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5F9B1B762F1E9D3E000DEC2D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5F9B1BAA2F1E9EF5000DEC2D /* PulseNetworking in Frameworks */,
+				5F9B1BB32F1E9F25000DEC2D /* PulseUI in Frameworks */,
+				5F9B1BA72F1E9EDE000DEC2D /* PulseCore in Frameworks */,
+				5F9B1BB02F1E9F17000DEC2D /* PulseServices in Frameworks */,
+				5F9B1BAD2F1E9F07000DEC2D /* PulsePersistence in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -69,6 +166,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5F9B1BCF2F1EA0D2000DEC2D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +182,10 @@
 				5F9B1B7B2F1E9D3E000DEC2D /* Pulse */,
 				5F9B1B8B2F1E9D40000DEC2D /* PulseTests */,
 				5F9B1B952F1E9D40000DEC2D /* PulseUITests */,
+				5F9B1BD32F1EA0D2000DEC2D /* PulseNotificationService */,
+				5F9B1C042F1EA16F000DEC2D /* PulseWidgets */,
+				5F621B252F1EDD12005F2ECE /* PulseWidgets */,
+				5F9B1BB92F1EA082000DEC2D /* Frameworks */,
 				5F9B1B7A2F1E9D3E000DEC2D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,13 +196,46 @@
 				5F9B1B792F1E9D3E000DEC2D /* Pulse.app */,
 				5F9B1B882F1E9D40000DEC2D /* PulseTests.xctest */,
 				5F9B1B922F1E9D40000DEC2D /* PulseUITests.xctest */,
+				5F9B1BD22F1EA0D2000DEC2D /* PulseNotificationService.appex */,
+				5F621B222F1EDD12005F2ECE /* PulseWidgetsExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5F9B1BB92F1EA082000DEC2D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5F9B1BBA2F1EA082000DEC2D /* WidgetKit.framework */,
+				5F9B1BBC2F1EA082000DEC2D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5F621B212F1EDD12005F2ECE /* PulseWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F621B372F1EDD13005F2ECE /* Build configuration list for PBXNativeTarget "PulseWidgetsExtension" */;
+			buildPhases = (
+				5F621B1E2F1EDD12005F2ECE /* Sources */,
+				5F621B1F2F1EDD12005F2ECE /* Frameworks */,
+				5F621B202F1EDD12005F2ECE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5F621B252F1EDD12005F2ECE /* PulseWidgets */,
+			);
+			name = PulseWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = PulseWidgetsExtension;
+			productReference = 5F621B222F1EDD12005F2ECE /* PulseWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		5F9B1B782F1E9D3E000DEC2D /* Pulse */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5F9B1B9C2F1E9D40000DEC2D /* Build configuration list for PBXNativeTarget "Pulse" */;
@@ -102,16 +243,24 @@
 				5F9B1B752F1E9D3E000DEC2D /* Sources */,
 				5F9B1B762F1E9D3E000DEC2D /* Frameworks */,
 				5F9B1B772F1E9D3E000DEC2D /* Resources */,
+				5F9B1BDE2F1EA0D2000DEC2D /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				5F9B1BD82F1EA0D2000DEC2D /* PBXTargetDependency */,
+				5F621B342F1EDD13005F2ECE /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5F9B1B7B2F1E9D3E000DEC2D /* Pulse */,
 			);
 			name = Pulse;
 			packageProductDependencies = (
+				5F9B1BA62F1E9EDE000DEC2D /* PulseCore */,
+				5F9B1BA92F1E9EF5000DEC2D /* PulseNetworking */,
+				5F9B1BAC2F1E9F07000DEC2D /* PulsePersistence */,
+				5F9B1BAF2F1E9F17000DEC2D /* PulseServices */,
+				5F9B1BB22F1E9F25000DEC2D /* PulseUI */,
 			);
 			productName = Pulse;
 			productReference = 5F9B1B792F1E9D3E000DEC2D /* Pulse.app */;
@@ -163,6 +312,28 @@
 			productReference = 5F9B1B922F1E9D40000DEC2D /* PulseUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		5F9B1BD12F1EA0D2000DEC2D /* PulseNotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F9B1BDB2F1EA0D2000DEC2D /* Build configuration list for PBXNativeTarget "PulseNotificationService" */;
+			buildPhases = (
+				5F9B1BCE2F1EA0D2000DEC2D /* Sources */,
+				5F9B1BCF2F1EA0D2000DEC2D /* Frameworks */,
+				5F9B1BD02F1EA0D2000DEC2D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5F9B1BD32F1EA0D2000DEC2D /* PulseNotificationService */,
+			);
+			name = PulseNotificationService;
+			packageProductDependencies = (
+			);
+			productName = PulseNotificationService;
+			productReference = 5F9B1BD22F1EA0D2000DEC2D /* PulseNotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -173,6 +344,9 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
+					5F621B212F1EDD12005F2ECE = {
+						CreatedOnToolsVersion = 26.2;
+					};
 					5F9B1B782F1E9D3E000DEC2D = {
 						CreatedOnToolsVersion = 26.2;
 					};
@@ -183,6 +357,9 @@
 					5F9B1B912F1E9D40000DEC2D = {
 						CreatedOnToolsVersion = 26.2;
 						TestTargetID = 5F9B1B782F1E9D3E000DEC2D;
+					};
+					5F9B1BD12F1EA0D2000DEC2D = {
+						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
@@ -195,6 +372,13 @@
 			);
 			mainGroup = 5F9B1B702F1E9D3E000DEC2D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5F9B1BA52F1E9EDE000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseCore" */,
+				5F9B1BA82F1E9EF5000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseNetworking" */,
+				5F9B1BAB2F1E9F07000DEC2D /* XCLocalSwiftPackageReference "Packages/PulsePersistence" */,
+				5F9B1BAE2F1E9F17000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseServices" */,
+				5F9B1BB12F1E9F25000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5F9B1B7A2F1E9D3E000DEC2D /* Products */;
 			projectDirPath = "";
@@ -203,11 +387,20 @@
 				5F9B1B782F1E9D3E000DEC2D /* Pulse */,
 				5F9B1B872F1E9D40000DEC2D /* PulseTests */,
 				5F9B1B912F1E9D40000DEC2D /* PulseUITests */,
+				5F9B1BD12F1EA0D2000DEC2D /* PulseNotificationService */,
+				5F621B212F1EDD12005F2ECE /* PulseWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		5F621B202F1EDD12005F2ECE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5F9B1B772F1E9D3E000DEC2D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -229,9 +422,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5F9B1BD02F1EA0D2000DEC2D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5F621B1E2F1EDD12005F2ECE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5F9B1B752F1E9D3E000DEC2D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -253,9 +460,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5F9B1BCE2F1EA0D2000DEC2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		5F621B342F1EDD13005F2ECE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5F621B212F1EDD12005F2ECE /* PulseWidgetsExtension */;
+			targetProxy = 5F621B332F1EDD13005F2ECE /* PBXContainerItemProxy */;
+		};
 		5F9B1B8A2F1E9D40000DEC2D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5F9B1B782F1E9D3E000DEC2D /* Pulse */;
@@ -266,9 +485,72 @@
 			target = 5F9B1B782F1E9D3E000DEC2D /* Pulse */;
 			targetProxy = 5F9B1B932F1E9D40000DEC2D /* PBXContainerItemProxy */;
 		};
+		5F9B1BD82F1EA0D2000DEC2D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5F9B1BD12F1EA0D2000DEC2D /* PulseNotificationService */;
+			targetProxy = 5F9B1BD72F1EA0D2000DEC2D /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		5F621B382F1EDD13005F2ECE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PulseWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thedavidwells.Pulse.PulseWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F621B392F1EDD13005F2ECE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PulseWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thedavidwells.Pulse.PulseWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		5F9B1B9A2F1E9D40000DEC2D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -530,9 +812,72 @@
 			};
 			name = Release;
 		};
+		5F9B1BDC2F1EA0D2000DEC2D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseNotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PulseNotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thedavidwells.Pulse.PulseNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F9B1BDD2F1EA0D2000DEC2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PulseNotificationService/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PulseNotificationService;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thedavidwells.Pulse.PulseNotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5F621B372F1EDD13005F2ECE /* Build configuration list for PBXNativeTarget "PulseWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F621B382F1EDD13005F2ECE /* Debug */,
+				5F621B392F1EDD13005F2ECE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		5F9B1B742F1E9D3E000DEC2D /* Build configuration list for PBXProject "Pulse" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -569,7 +914,62 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		5F9B1BDB2F1EA0D2000DEC2D /* Build configuration list for PBXNativeTarget "PulseNotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F9B1BDC2F1EA0D2000DEC2D /* Debug */,
+				5F9B1BDD2F1EA0D2000DEC2D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5F9B1BA52F1E9EDE000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PulseCore;
+		};
+		5F9B1BA82F1E9EF5000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseNetworking" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PulseNetworking;
+		};
+		5F9B1BAB2F1E9F07000DEC2D /* XCLocalSwiftPackageReference "Packages/PulsePersistence" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PulsePersistence;
+		};
+		5F9B1BAE2F1E9F17000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseServices" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PulseServices;
+		};
+		5F9B1BB12F1E9F25000DEC2D /* XCLocalSwiftPackageReference "Packages/PulseUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PulseUI;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5F9B1BA62F1E9EDE000DEC2D /* PulseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PulseCore;
+		};
+		5F9B1BA92F1E9EF5000DEC2D /* PulseNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PulseNetworking;
+		};
+		5F9B1BAC2F1E9F07000DEC2D /* PulsePersistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PulsePersistence;
+		};
+		5F9B1BAF2F1E9F17000DEC2D /* PulseServices */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PulseServices;
+		};
+		5F9B1BB22F1E9F25000DEC2D /* PulseUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PulseUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5F9B1B712F1E9D3E000DEC2D /* Project object */;
 }
